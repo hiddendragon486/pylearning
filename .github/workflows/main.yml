@@ -1,0 +1,16 @@
+name: test workflow
+on: push
+
+jobs:
+  first_job:
+    runs-on: ubuntu-latest
+    steps:
+      - name: checkout repo
+        uses: actions/checkout@v4
+
+      - name: check files
+        run: ls -lah
+
+      - name: run python program
+        run: python3 hello.py
+        
